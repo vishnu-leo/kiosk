@@ -1,0 +1,126 @@
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2c3e50;
+  --bg-color: #f7f9fb;
+  --card-bg: #ffffff;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg-color); display: flex; flex-direction: column; height: 100vh; overflow:hidden;}
+
+header {
+  background: var(--secondary-color);
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-bar { padding: 12px 20px; border-radius: 30px; border: none; width: 350px; font-size: 16px; transition: 0.3s;}
+.search-bar:focus { box-shadow: 0 0 0 3px var(--primary-color); outline:none;}
+
+.kiosk-container { display: flex; flex: 1; overflow: hidden; }
+
+.main-content { flex: 3; display: flex; flex-direction: column; padding: 25px; overflow-y: auto; }
+
+.actions { display: flex; gap: 15px; margin-bottom: 25px; align-items:center; }
+
+.action-btn {
+  background: var(--primary-color); color: white; border: none; padding: 15px 30px; font-size: 16px;
+  font-weight: 600; border-radius: 30px; cursor: pointer; display: flex; align-items: center;
+  gap: 10px; transition: transform 0.2s, background 0.2s; box-shadow: 0 4px 6px rgba(52, 152, 219, 0.3);
+}
+
+.action-btn:hover { background: #2980b9; transform: translateY(-2px); }
+.recording { background: #e74c3c !important; animation: pulse 1s infinite alternate; }
+
+@keyframes pulse { from { transform: scale(1); box-shadow: 0 0 10px #e74c3c;} to { transform: scale(1.05); box-shadow: 0 0 20px #e74c3c;} }
+
+.status-indicator { margin-left: auto; font-weight: bold; color: #7f8c8d; font-size:18px;}
+
+/* Spinner for Loading */
+.spinner {
+  display: inline-block; width: 16px; height: 16px;
+  border: 3px solid rgba(0,0,0,0.1); border-radius: 50%;
+  border-top-color: var(--primary-color); animation: spin 1s ease-in-out infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Grid */
+.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+
+.card {
+  background: var(--card-bg); border-radius: var(--radius); padding: 20px;
+  text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: all 0.25s ease; position: relative; border: 2px solid transparent; cursor: pointer;
+}
+
+/* Gesture Selection Highlighting */
+.selected-item { border: 3px solid #2ecc71; transform: scale(1.05); box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(0,0,0,0.1); }
+.card img { width: 120px; height: 120px; object-fit: cover; margin-bottom: 15px; border-radius: 8px;}
+.card h3 { font-size: 16px; color: var(--secondary-color); margin-bottom: 5px; text-transform: capitalize;}
+.card p { font-weight: bold; color: #27ae60; font-size: 18px; margin-bottom: 15px;}
+.add-btn { background: #ecf0f1; color: var(--secondary-color); border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; width: 100%; font-weight: bold; transition: 0.2s; }
+.card:hover .add-btn { background: var(--primary-color); color: white;}
+
+/* Sidebar */
+.sidebar { flex: 1; background: white; border-left: 1px solid #eaeaea; padding: 25px; display: flex; flex-direction: column; }
+.sidebar h2 { border-bottom: 2px solid var(--bg-color); padding-bottom: 15px; margin-bottom: 20px; color: var(--secondary-color); }
+.cart-items { flex: 1; overflow-y: auto; margin-bottom: 20px; }
+.cart-item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid #f4f6f9; font-size:16px;}
+.cart-total { font-size: 24px; font-weight: bold; padding-top: 20px; border-top: 2px solid var(--secondary-color); display: flex; justify-content: space-between; margin-bottom: 20px;}
+
+.checkout-btn { background: #27ae60; color: white; border: none; padding: 18px; font-size: 18px; font-weight: bold; border-radius: var(--radius); cursor: pointer; transition: 0.2s;}
+.checkout-btn:hover { background: #2ecc71; transform: scale(1.02); }
+
+.remove-btn {
+  margin-left: 10px;
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.remove-btn:hover {
+  background: #c0392b;
+}
+
+/* Modal Styles */
+.modal-overlay, .success-popup {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center;
+  z-index: 1000; animation: fadein 0.3s;
+}
+
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+
+.modal {
+  background: white; padding: 30px; border-radius: var(--radius); width: 450px;
+  animation: slidein 0.3s ease-out; box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+@keyframes slidein { from { transform: translateY(-30px); opacity: 0;} to { transform: translateY(0); opacity: 1;} }
+
+.modal h2 { margin-bottom: 20px; color: var(--secondary-color); text-align: center;}
+.modal-list { list-style: none; margin-bottom: 20px; max-height:200px; overflow-y:auto; padding-right:10px;}
+.modal-list li { display: flex; justify-content: space-between; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #eee; font-size: 16px;}
+.modal-total { font-size: 20px; text-align: right; margin-bottom: 25px; color: #27ae60;}
+
+.modal-actions { display: flex; gap: 15px; }
+.btn-secondary { background: #bdc3c7; color: white; flex:1; padding: 15px; font-weight: bold; border:none; border-radius:8px; cursor: pointer;}
+.btn-primary { background: #2980b9; color: white; flex:1; padding: 15px; font-weight: bold; border:none; border-radius:8px; cursor: pointer;}
+.btn-secondary:hover { background: #95a5a6; }
+.btn-primary:hover { background: #3498db; }
+
+/* Success Format */
+.success-content { background: white; padding: 40px; border-radius: var(--radius); text-align: center; width: 400px; transform: scale(1); animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+@keyframes pop { from {transform: scale(0.8);} to {transform: scale(1);} }
+.success-content h2 { margin-bottom: 15px; color: #27ae60;}
+.order-details { background: #f8f9fa; padding: 15px; border-radius: 8px; margin: 20px 0;}

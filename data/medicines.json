@@ -1,0 +1,122 @@
+[
+  {
+    "name": "paracetamol",
+    "price": 20,
+    "image": "https://www.stelonbiotech.com/wp-content/uploads/2022/04/PYREMUST-650-TAB.jpg",
+    "keywords": "paracetamol fever tablet pain relief"
+  },
+  {
+    "name": "crocin",
+    "price": 30,
+    "image": "https://rukminim2.flixcart.com/image/480/480/kr58yvk0/allopathy/y/y/w/650-advance-crocin-original-imag5ydyyggm6r2m.jpeg?q=90",
+    "keywords": "crocin cold medicine headache"
+  },
+  {
+    "name": "dolo 650",
+    "price": 35,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdkJ446eZLO9JC0ZSAWyRszh4m8I4zJqFnEg&s",
+    "keywords": "dolo 650 pain relief fever body ache"
+  },
+  {
+    "name": "aspirin",
+    "price": 25,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYJavHyhN1n1b-cMc5ixziBiHJlArnahVjgw&simages/aspirin.jpg",
+    "keywords": "aspirin headache blood thinner"
+  },
+  {
+    "name": "vicks vaporub",
+    "price": 80,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfL1P7sy8qVnj3R7qfYVz0hSLZxgoRPr8bLQ&s",
+    "keywords": "vicks cold balm cough rub"
+  },
+  {
+    "name": "benadryl",
+    "price": 60,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5cHJN3WJWeWxDqwZxN2o_I6aJFiyQYPe9A&s",
+    "keywords": "benadryl cough syrup allergy"
+  },
+  {
+    "name": "calpol",
+    "price": 25,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHAzYBr2OsDofCOo9YjBzT_PM0HFoDhISzw&s",
+    "keywords": "calpol fever kids paracetamol"
+  },
+  {
+    "name": "combiflam",
+    "price": 40,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlnpBofaCODdDzcR20Yk9pF9BXQC0ZPvFucA&s",
+    "keywords": "combiflam painkiller muscle pain"
+  },
+  {
+    "name": "disprin",
+    "price": 15,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPxVMOR71kSl0DIHECR3EdZiyRkidPL0xyGQ&s",
+    "keywords": "disprin headache soluble fever"
+  },
+  {
+    "name": "gelusil",
+    "price": 50,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfSLDX7WQJGMzPo35fkqXcuWw2_AmtvJbJWA&s",
+    "keywords": "gelusil antacid acidity gas stomach"
+  },
+  {
+    "name": "eno",
+    "price": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShkU5rWztjy5uKec58mVFDbfn6AlsiUT6xYA&s",
+    "keywords": "eno acidity gas relief powder"
+  },
+  {
+    "name": "pan d",
+    "price": 90,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjCdfv5DkBG0NWaI26jI7tiFqDYPKSTZm1tA&s",
+    "keywords": "pan d acidity capsules stomach acid"
+  },
+  {
+    "name": "rantac",
+    "price": 35,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1MY-MBG-wHWmhIkyNfb2PNXBPIde_n7Z5A&s",
+    "keywords": "rantac acid reflux ulcer"
+  },
+  {
+    "name": "zincovit",
+    "price": 120,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHAzYBr2OsDofCOo9YjBzT_PM0HFoDhISzw&s",
+    "keywords": "zincovit multivitamin immunity vitamins"
+  },
+  {
+    "name": "becosules",
+    "price": 110,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfSLDX7WQJGMzPo35fkqXcuWw2_AmtvJbJWA&s",
+    "keywords": "becosules b-complex vitamins capsules"
+  },
+  {
+    "name": "liv 52",
+    "price": 95,
+    "image": "https://himalayawellness.in/cdn/shop/files/Liv-52-film-coated-tablets-1_ec163c16-e1b9-415d-8823-14ffdf25f504_1024x1024.jpg?v=1746784213",
+    "keywords": "liv 52 liver tonic digestion"
+  },
+  {
+    "name": "digene",
+    "price": 60,
+    "image": "https://www.clickoncare.com/cdn/shop/products/digene-antigas-mint-3674406628.jpg?v=1681808497",
+    "keywords": "digene antacid tablets acidity indigestion"
+  },
+  {
+    "name": "ors",
+    "price": 20,
+    "image": "https://cdn01.pharmeasy.in/dam/products_otc/W81928/prolyte-ors-orange-drink-sachet-21-gm-2-1654249497.jpg",
+    "keywords": "ors hydration diarrhea electrolytes"
+  },
+  {
+    "name": "metrogyl",
+    "price": 45,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBSMkWLazGe2TzzxlwzWO73ncuSTy2j5ATQ&s",
+    "keywords": "metrogyl stomach infection antibiotic"
+  },
+  {
+    "name": "azithral",
+    "price": 150,
+    "image": "https://images.apollo247.in/pub/media/catalog/product/a/z/azi0013_1.jpg",
+    "keywords": "azithral azithromycin antibiotic throat infection"
+  }
+]
